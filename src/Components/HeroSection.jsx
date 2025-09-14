@@ -1,15 +1,13 @@
 import React from "react"
-import HeroImage from "../assets/h2.jpg"
-import Navbar from "./Navbar"
-import { FloatButton } from 'antd';
+// import Navbar from "./Navbar"
 import FloatNavbar from "./FloatNavbar";
-import logo from '/images/closing.png';
+import logo from "/images/closing.png";
 
 const HeroSection = () => {
   return (
     <div>
       <FloatNavbar/>
-      <div className="w-full lg:h-[100vh] h-[55vh] sm:h-[70vh] bg-primary px-2">
+      <div className="w-full md:h-[60vh] lg:h-[100vh] h-[55vh] sm:h-[70vh] bg-primary px-2]">
         {/* <Navbar /> */}
         <div className=" w-full font-Poppins flex items-center sm:justify-start justify-center lg:space-x-64 pt-[16%] lg:pt-[12%] sm:pt-[10%] sm:pb-5">
 

@@ -8,7 +8,7 @@ const AboutMe = () => {
           text content
         </div>
 
-        <div className="bg-white w-[60%] h-[100vh]">
+        <div className="bg-green-400 w-[60%] h-[100vh]">
           about image
         </div>
       </div>

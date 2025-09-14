@@ -1,4 +1,4 @@
-import { Route, Router, Routes } from "react-router-dom";
+
 import "./App.css";
 import Home from "./Pages/Home";
 
@@ -12,3 +12,8 @@ function App() {
 }
 
 export default App;
+
+
+
+
+
